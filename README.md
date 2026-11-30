@@ -1,76 +1,106 @@
-![Terminal illustration tracing a request from an API through a workflow to a database and its deployment environment.](./assets/backend-banner.svg)
+<div align="center">
 
-# Navneet Saunee
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Navneet%20Saunee&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20Backend%20Engineer&descAlignY=58&descSize=18)
 
-<!-- Role title: edit the bold line below. -->
-**Python Backend Engineer**
+</div>
 
-I build reliable Python backends, design REST APIs, and optimize relational databases. I take the same interest in how a system is deployed, operated, and scaled as in how its code is written.
+<div align="center">
 
-[Portfolio](https://navneets.dpdns.org/) · [LinkedIn](https://www.linkedin.com/in/navneet-saunee-8972aa200/)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=600&lines=Python+Backend+Engineer;Django+%C2%B7+FastAPI+%C2%B7+PostgreSQL;Building+APIs+that+don%27t+wake+you+at+3am;Log+Pose+set+to%3A+clean+architecture;AWS+Certified+%C2%B7+4.8+yrs+production+backend)](https://git.io/typing-svg)
 
-> Every unindexed query eventually costs you a weekend.
+</div>
 
-## What I build
+<div align="center">
 
-- **REST APIs** with clear contracts for applications and third-party integrations.
-- **Relational data systems** with deliberate schema design, indexing, and query tuning.
-- **Workflow and business systems** for dispatch, compliance, monitoring, and logistics.
-- **Docker and AWS deployments** with an eye on how services behave in production.
+[![Portfolio](https://img.shields.io/badge/Portfolio-navneets.dpdns.org-38BDF8?style=flat-square&logo=safari&logoColor=white)](https://navneets.dpdns.org/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-navneet--saunee-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/navneet-saunee-8972aa200/)
+[![AWS Certified](https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?style=flat-square&logo=amazonaws&logoColor=white)](https://aws.amazon.com/certification/certified-cloud-practitioner/)
 
-## Selected production systems
+</div>
 
-<details>
-<summary><strong>Enterprise Digital Ticketing &amp; Field Compliance Platform</strong></summary>
+---
 
-Built backend APIs for field ticketing, dispatch, inspection, and reporting. Structured the workflow modules and tuned PostgreSQL queries to support reliable access to operational data.
+Backend engineer with ~4.8 years shipping Python systems to production — REST APIs, relational databases, cloud deployments. I treat architecture like a Grand Line voyage: plan the route, stay alert for sea kings (a.k.a. N+1 queries), and get the crew home without a 3am page.
 
-**Stack** · Python, Django, DRF, PostgreSQL, React, AWS
+> *Every unindexed query eventually costs you a weekend.*
 
-</details>
+---
 
-<details>
-<summary><strong>Child Online Safety &amp; Activity Monitoring Platform</strong></summary>
+## ⚙️ What I Build
 
-Developed APIs for real-time activity monitoring, implemented authentication and authorization, and integrated automated safety alerts.
+- **REST APIs & third-party integrations** — clean contracts, versioned endpoints, reliable auth flows
+- **Relational databases & query optimization** — deliberate schema design, indexing, and tuning under load
+- **Cloud deployment & infrastructure** — AWS (EC2, S3, Lambda, IAM) and Docker, with an eye on production behaviour
+- **Workflow & compliance backend systems** — dispatch, field ops, monitoring, and audit-trail logic
 
-**Stack** · Python, Flask, AWS Lambda, Firebase, .NET, Flutter
+---
 
-</details>
+## 🛠️ Tech Stack
 
-<details>
-<summary><strong>Enterprise Warehouse &amp; Fleet Logistics System</strong></summary>
+<div align="center">
 
-Built Django services for stock transfers, route planning, and delivery milestones. Integrated the tracking interface with backend endpoints and tested the workflows for reliability.
+**Core**
 
-**Stack** · Python, Django, DRF, AWS, JavaScript
+[![Core skills](https://skillicons.dev/icons?i=python,django,fastapi,flask,postgresql,mysql,redis&theme=dark)](https://skillicons.dev)
 
-</details>
+**Cloud & DevOps**
 
-## Technical stack
+[![Cloud & DevOps](https://skillicons.dev/icons?i=aws,docker,linux,git&theme=dark)](https://skillicons.dev)
 
-**Production experience**  
-Python, Django, Django REST Framework, FastAPI, Flask, PostgreSQL, MySQL, Redis, AWS (EC2, S3, IAM, Lambda), Docker, Linux, Git
+**Exploring**
 
-**Working knowledge**  
-Celery, SQLAlchemy, Pydantic, MongoDB, Elasticsearch, SQLite, Oracle Cloud (OCI), Caddy, Tailscale, Cloudflare DNS, Scrapy, JavaScript
+[![Exploring](https://skillicons.dev/icons?i=react,typescript,githubactions&theme=dark)](https://skillicons.dev)
 
-**Currently exploring**  
-AI/ML, LLMs, RAG, AI Agents, React, TypeScript, DevOps/CI/CD, Cybersecurity
+</div>
 
-## Engineering lab
+---
 
-My self-hosted lab runs Docker services on OCI. Cloudflare DNS points public domains at Caddy, which terminates TLS and proxies requests to containers. Tailscale provides private access to the lab, including AdGuard Home for DNS.
+## 🚀 Personal Projects
+
+### ⭐ AniTrack
+
+> Personal anime, movie and TV tracker — because spreadsheets are not a tracking system.
+
+Built with **React 19**, **TypeScript**, **Hono**, **Cloudflare Workers**, and **D1**. Live search powered by AniList GraphQL and TMDB. Deployed entirely on Cloudflare's edge.
+
+[![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://reactjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Cloudflare](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)](https://workers.cloudflare.com/)
+[![Hono](https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white)](https://hono.dev/)
+[![D1](https://img.shields.io/badge/Cloudflare_D1-F38020?style=flat-square&logo=cloudflare&logoColor=white)](https://developers.cloudflare.com/d1/)
+
+🔗 [github.com/navneet379/anitack](https://github.com/navneet379/anitack)
+
+---
+
+### JobSync Chrome Extension
+
+> Manifest V3 Chrome extension for a self-hosted job tracker. Captures postings from LinkedIn, Greenhouse, Lever and more — AI-powered field extraction with duplicate detection built in. Companion integration, not the upstream project.
+
+[![Chrome Extension](https://img.shields.io/badge/Chrome_Extension-MV3-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://developer.chrome.com/docs/extensions/)
+[![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)](https://nextjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![AI](https://img.shields.io/badge/AI_Extraction-A78BFA?style=flat-square&logo=openai&logoColor=white)](https://github.com/navneet379/jobsync-chrome-extension)
+
+🔗 [github.com/navneet379/jobsync-chrome-extension](https://github.com/navneet379/jobsync-chrome-extension)
+
+---
+
+## 🧪 Engineering Lab
+
+Self-hosted homelab running Docker services on Oracle Cloud Infrastructure. Cloudflare DNS routes public domains through Caddy for TLS termination and reverse proxying. Tailscale provides a private mesh for remote access, with AdGuard Home handling DNS.
 
 <details>
 <summary>View lab topology</summary>
+
+&nbsp;
 
 ```mermaid
 flowchart LR
     Public["Public traffic"] --> DNS["Cloudflare DNS"]
     Private["Private devices"] --> Tail["Tailscale"]
     subgraph OCI["Oracle Cloud Infrastructure"]
-        Caddy["Caddy TLS reverse proxy"] --> Apps["Docker services"]
+        Caddy["Caddy\nTLS reverse proxy"] --> Apps["Docker services"]
         AdGuard["AdGuard Home"]
     end
     DNS --> Caddy
@@ -80,17 +110,38 @@ flowchart LR
 
 </details>
 
-## GitHub activity
+---
 
-<details>
-<summary>Show contribution snake</summary>
+## 📈 GitHub Activity
 
-![Contribution snake generated from my GitHub contribution calendar.](https://github.com/navneet379/navneet379/raw/contribution-snake/github-snake-dark.svg)
+<div align="center">
 
-</details>
+![GitHub contribution snake](https://github.com/navneet379/navneet379/raw/contribution-snake/github-snake-dark.svg)
 
-[View my GitHub contribution calendar](https://github.com/navneet379#contributions)
+</div>
 
 ---
 
-*Off the clock, the Log Pose points toward the next systems rabbit hole. Mr. Robot on screen, synthwave, lo-fi, or an anime OST in the headphones.*
+## `// off_duty.log`
+
+<div align="center">
+
+<img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="280" alt="lo-fi coding" />
+
+</div>
+
+&nbsp;
+
+🗺️ **Log Pose locked.** Still searching the Grand Line for the mythical "One Piece" — currently believed to be a codebase with 100% test coverage and zero circular imports. The journey continues.
+
+🦸 Watches every Marvel project in release order. Yes, including *What If...?*. No regrets. *With great power comes great responsibility... to index your queries.*
+
+🎵 Background stack: **synthwave** for deep work · **lo-fi** for code review · **anime OSTs** for the final push before a deadline.
+
+---
+
+<div align="center">
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer)
+
+</div>
